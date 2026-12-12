@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-10-15 05:51:12.915989700 UTC
+// 2026-12-12 20:07:52.363906100 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: schemasystem.dll
